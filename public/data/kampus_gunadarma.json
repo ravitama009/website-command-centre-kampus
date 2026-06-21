@@ -1,0 +1,185 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-D",
+        "nama": "Kampus D Gunadarma",
+        "kategori": "Kampus Utama & Rektorat",
+        "warna": "#38bdf8",
+        "alamat": "Jl. Margonda Raya No.100, Pondok Cina, Kec. Beji, Kota Depok",
+        "desc": "Gedung pusat administrasi utama (Rektorat), Fakultas Ilmu Komputer (FIK), ruang pendaftaran mahasiswa baru, serta dilengkapi fasilitas Auditorium utama."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8331876335958, -6.368352401242057]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-E",
+        "nama": "Kampus E Gunadarma",
+        "kategori": "Kampus Terpadu",
+        "warna": "#a855f7",
+        "alamat": "Jl. Akses UI, Kelapa Dua, Cimanggis, Kota Depok",
+        "desc": "Pusat perkuliahan untuk Fakultas Teknologi Industri (FTI), Fakultas Ekonomi, Fakultas Sastra, serta dikelilingi oleh ruang sekretariat UKM."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.84192098826036, -6.354339335228256]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-G",
+        "nama": "Kampus G Gunadarma",
+        "kategori": "Kampus Wilayah",
+        "warna": "#10b981",
+        "alamat": "Jl. Akses UI, Kelapa Dua, Cimanggis, Kota Depok",
+        "desc": "Gedung perkuliahan dan laboratorium pendukung yang digunakan untuk menampung aktivitas akademik mahasiswa di zona Kelapa Dua."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.84524469093965, -6.353805535775918]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-H",
+        "nama": "Kampus H Gunadarma",
+        "kategori": "Kampus Laboratorium",
+        "warna": "#f59e0b",
+        "alamat": "Jl. Akses UI, Kelapa Dua, Cimanggis, Kota Depok",
+        "desc": "Gedung pusat laboratorium terpadu, ruang kuliah multimedia, dan gedung pertemuan bagi civitas akademika wilayah Kelapa Dua."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.83790050051901, -6.3529177249080995]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-F1",
+        "nama": "Kampus F1 Gunadarma",
+        "kategori": "Rumpun Kampus F",
+        "warna": "#ec4899",
+        "alamat": "Jl. Komplek Hankam, Kelapa Dua, Cimanggis, Kota Depok",
+        "desc": "Fasilitas ruang perkuliahan reguler dan ruang administrasi jurusan bagi fakultas di bawah naungan regional Kampus F."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.85042210198577, -6.3446478671342055]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-F2",
+        "nama": "Kampus F2 Gunadarma",
+        "kategori": "Rumpun Kampus F",
+        "warna": "#ec4899",
+        "alamat": "Jl. Tugu Raya, Kelapa Dua, Cimanggis, Kota Depok",
+        "desc": "Gedung perkuliahan penunjang kelas teori yang digunakan secara intensif bagi berbagai jurusan dan fakultas."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.85292136313012, -6.345700610244866]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-F3",
+        "nama": "Kampus F3 Gunadarma",
+        "kategori": "Rumpun Kampus F",
+        "warna": "#ec4899",
+        "alamat": "Jl. RTM (Rumah Tahanan Militer), Kelapa Dua, Cimanggis, Kota Depok",
+        "desc": "Gedung kampus pendukung yang difasilitasi dengan ruang kelas teori, ruang dosen, dan fasilitas penunjang kegiatan kemahasiswaan."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8511708747059, -6.353884531914134]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-F4",
+        "nama": "Kampus F4 Gunadarma",
+        "kategori": "Rumpun Kampus F",
+        "warna": "#ec4899",
+        "alamat": "Jl. Raya Bogor KM 31, Cimanggis, Kota Depok",
+        "desc": "Gedung perkuliahan yang lokasinya strategis di sisi jalur utama Jalan Raya Bogor untuk memudahkan akses transportasi mahasiswa luar kota."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.86475998588713, -6.373105892672223]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-F5",
+        "nama": "Kampus F5 Gunadarma",
+        "kategori": "Rumpun Kampus F",
+        "warna": "#ec4899",
+        "alamat": "Jl. Margonda Raya, Pondok Cina, Kec. Beji, Kota Depok",
+        "desc": "Gedung perkuliahan pendukung yang terletak di koridor Margonda, berfungsi mengimbangi intensitas kapasitas akademik dari Kampus D."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.83773954541243, -6.36912574134979]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-F6",
+        "nama": "Kampus F6 Gunadarma",
+        "kategori": "Rumpun Kampus F",
+        "warna": "#ec4899",
+        "alamat": "Jl. Tugu Raya, Kelapa Dua, Cimanggis, Kota Depok",
+        "desc": "Kompleks gedung kelas teori tambahan yang terintegrasi di wilayah klaster pendidikan Kelapa Dua."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.85383068826037, -6.345791579317016]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-F7",
+        "nama": "Kampus F7 Gunadarma",
+        "kategori": "Rumpun Kampus F",
+        "warna": "#ec4899",
+        "alamat": "Jl. Raya Tapos, Cimanggis, Kota Depok",
+        "desc": "Unit bangunan kampus penunjang yang berlokasi di area pengembangan Tapos, melayani jangkauan regional pendidikan timur Depok."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8820936874481, -6.344503068042224]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "KAMPUS-F8",
+        "nama": "Kampus F8 Gunadarma",
+        "kategori": "Rumpun Kampus F",
+        "warna": "#ec4899",
+        "alamat": "Jl. Margonda Raya, Pondok Cina, Kec. Beji, Kota Depok",
+        "desc": "Fasilitas gedung ruang kuliah eksklusif baru di kawasan utama Margonda guna mendukung aktivitas program pascasarjana dan laboratorium komputer modern."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.84073499329918, -6.369815953845822]
+      }
+    }
+  ]
+}
